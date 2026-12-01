@@ -1,60 +1,30 @@
-# Hey, soy Ángel 👋
+# Hola, soy Angel Betz 👋
 
-**Estudiante de Ingeniería en Gestión de Tecnologías de la Información** | UVEG  
-Enfocado en ciberseguridad, redes y automatización. Basado en Ciudad de México 🇲🇽
+**Ingeniero en Gestión de TI** (UVEG, egresado, título en trámite) · CDMX · Soporte técnico, redes y ciberseguridad básica.
 
----
+Construyo herramientas prácticas para aprender y demostrar habilidades: escaneo de redes, monitoreo RF y sistemas de tickets. Todo con documentación clara y código funcional.
 
-## 🛠️ Stack técnico
+## 🚀 Proyectos destacados
 
-**Sistemas operativos**  
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=arch-linux&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white)
+| Proyecto | Qué hace | Tecnologías |
+|---|---|---|
+| [network-scanner](https://github.com/AngelBetz/network-scanner) | Escáner de red LAN con reporte HTML | Python, Nmap, sockets |
+| [rf-monitor-cdmx](https://github.com/AngelBetz/rf-monitor-cdmx) | Monitor RF con RTL-SDR y dashboard | Python, RTL-SDR, GQRX |
+| [helpdesk-tickets-java](https://github.com/AngelBetz/helpdesk-tickets-java) | Sistema de tickets help desk | Java, SQL |
 
-**Lenguajes**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
+## 🛠️ Stack
 
-**Herramientas de seguridad**  
-![Nmap](https://img.shields.io/badge/Nmap-blue?style=flat)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
+`Python` `Java` `SQL` `Linux (Arch/Ubuntu)` `TCP/IP & LAN` `Nmap` `SSH` `RTL-SDR/RF` `Microsoft 365` `SAP POS`
 
-**Radio / SDR**  
-![RTL-SDR](https://img.shields.io/badge/RTL--SDR_Blog_V3-red?style=flat)
-![GQRX](https://img.shields.io/badge/GQRX-darkgreen?style=flat)
+## 📂 Qué encontrarás aquí
 
----
+- Código funcional y probado, no solo capturas
+- README con uso, ejemplos y limitaciones
+- Proyectos de laboratorio casero y monitoreo RF en CDMX
 
-## 🔭 Proyectos
+## 📫 Contacto
 
-### 🏠 Home Cybersecurity Lab
-Lab personal en Arch Linux para práctica de seguridad ofensiva y defensiva.  
-**Stack:** Arch Linux · Nmap · Wireshark · BlackArch  
-**Foco:** Reconocimiento de red, escaneo de puertos, análisis de tráfico en entorno controlado.
+- Email: luis.angel.050299@gmail.com
+- Ubicación: Gustavo A. Madero, CDMX
 
-### 📡 RTL-SDR Radio Monitor — CDMX
-Monitoreo de frecuencias de radio en Ciudad de México usando SDR.  
-**Stack:** RTL-SDR Blog V3 · GQRX · SDR++ · OP25 · Arch Linux  
-**Objetivo:** Primer feed activo de escáner de emergencias CDMX en Broadcastify.
-
----
-
-## 📚 En proceso
-
-- 🎯 Certificación **eJPT** (eLearnSecurity Junior Penetration Tester)
-- 🏁 CTFs en **TryHackMe** y **PicoCTF**
-- 📖 Ruta: Criptografía → Redes → Explotación básica
-
----
-
-## 📊 Stats
-
-![Angel's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AngelBetz&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AngelBetz&layout=compact&theme=dark&hide_border=true&bg_color=0d1117)
-
----
-
-## 🤝 Contacto
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:luis.angel.0502992@gmail.com)
+> "Prefiero persistir." — proyecto personal de aprendizaje continuo.
