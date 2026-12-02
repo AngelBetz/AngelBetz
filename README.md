@@ -1,3 +1,5 @@
+![portada](portada.jpg)
+
 # Angel Betz
 
 **Ingeniero en Gestión de TI** · UVEG (egresado, título en trámite, promedio 90.6) · CDMX
